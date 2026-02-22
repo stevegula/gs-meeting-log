@@ -1,0 +1,60 @@
+{
+  "projectType": "custom",
+  "schema": {
+    "primaryField": "topic",
+    "fields": [
+      {
+        "key": "topic",
+        "label": "Topic",
+        "type": "string",
+        "required": true
+      },
+      {
+        "key": "date",
+        "label": "Date & Time",
+        "type": "datetime",
+        "required": true,
+        "sortable": true
+      },
+      {
+        "key": "attendees",
+        "label": "Attendees",
+        "type": "string",
+        "listDisplay": true
+      },
+      {
+        "key": "type",
+        "label": "Meeting Type",
+        "type": "enum",
+        "options": ["Standup", "1:1", "Team", "Client", "All Hands", "Interview", "Other"],
+        "listDisplay": true,
+        "sortable": true
+      },
+      {
+        "key": "action_items",
+        "label": "Action Items",
+        "type": "text"
+      },
+      {
+        "key": "follow_up",
+        "label": "Follow-Up Needed",
+        "type": "checked"
+      },
+      {
+        "key": "priority",
+        "label": "Priority",
+        "type": "priority"
+      },
+      {
+        "key": "meeting_url",
+        "label": "Meeting Link",
+        "type": "url"
+      },
+      {
+        "key": "notes",
+        "label": "Notes",
+        "type": "text"
+      }
+    ]
+  }
+}
